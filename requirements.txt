@@ -1,0 +1,7 @@
+kedro==1.9.0
+kedro-viz==12.6.0
+pyspark>=4.1
+boto3==1.45.0
+pyodbc==5.5.0
+python-dotenv==1.2.4
+psycopg2-binary==2.9.13

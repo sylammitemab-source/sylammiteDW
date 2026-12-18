@@ -1,0 +1,11 @@
+# Secrets
+.env
+airflow.env
+
+# Environnements et caches
+.venv/
+airflow_venv/
+__pycache__/
+
+# Données locales de MinIO
+minio-data/
